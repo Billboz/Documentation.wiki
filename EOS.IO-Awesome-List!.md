@@ -9,6 +9,7 @@ To get the latest updates and review the past updates use the social media platf
 [Twitter Page](https://twitter.com/eos_io)
 
 For the most interactive chat with over 25,000 members.
+
 [Telegram Channel](https://eos.io/chat/)
 
 
